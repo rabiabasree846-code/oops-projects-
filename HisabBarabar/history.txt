@@ -1,0 +1,11 @@
+MONTH|december|2000.0
+EXP|food - 900.00 paid by ali (Equal)
+EXP|tea - 300.00 paid by rabia (Equal)
+EXP|travel - 200.00 paid by rabia (Percentage)
+EXP|food - 600.00 paid by rabia (Shares)
+PAY|asra paid ali 100.00
+PAY|asra paid rabia 490.00
+BAL|ali|0.0
+BAL|asra|0.0
+BAL|rabia|0.0
+END
